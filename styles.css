@@ -1,0 +1,45 @@
+body {
+    background-color: beige;
+    max-width: 800px;
+}
+
+
+.home {
+    text-align: center;
+}
+
+
+.home ul {
+    list-style-type: none;
+    border: 3px solid brown;
+    padding: 32px;
+    background-color: lightpink;
+}
+
+
+h1 {
+    color: brown;
+    text-align: center;
+}
+
+
+
+.alfredo h2 {
+    color: brown;
+}
+
+
+.tacos {
+    background-color: beige;
+}
+
+
+
+.tacos h2 {
+    color: brown;
+}
+
+
+.pancakes h2 {
+    color: brown;
+}
